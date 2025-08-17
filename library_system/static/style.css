@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+    padding: 20px;
+}
+h1 {
+    color: #2b6cb0;
+}
+table {
+    background: white;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+th {
+    background: #2b6cb0;
+    color: white;
+}
+.message {
+    color: green;
+    font-weight: bold;
+}
+button {
+    background: #2b6cb0;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+}
